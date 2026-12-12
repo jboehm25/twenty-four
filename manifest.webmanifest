@@ -1,0 +1,13 @@
+{
+  "name": "Twenty-Four: Life in the UK practice",
+  "short_name": "Twenty-Four",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F3ECDD",
+  "theme_color": "#F3ECDD",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
