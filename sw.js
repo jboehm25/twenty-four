@@ -1,5 +1,5 @@
 // Caches the whole app on first open, so it works with no signal.
-const VERSION = 't24-69c788eb69';
+const VERSION = 't24-9be2203787';
 const FILES = [
   './', 'index.html', 'app.css', 'manifest.webmanifest',
   'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png',
