@@ -17,7 +17,8 @@ Two people, two iPhones, one month, one attempt. Needed for about 90 days.
 | Offline | Service worker caches every file at first open | Works on the Tube |
 | Storage | `localStorage` on each phone | No server, login or shared personal data |
 | Code | Plain HTML, CSS and JS modules, no dependencies, no build step | Least to go wrong |
-| Questions | Original, written against the handbook's five chapters | Official sets are paid, copyrighted material |
+| Source | Only the official guide: *Life in the United Kingdom: A Guide for New Residents*, 3rd edition, 25th impression 2022, © Crown copyright 2013 | It is the only thing the test covers |
+| Wording | Original. The guide's text is not copied into this repository | The site is public; the guide may be reproduced free of charge only for private study or within organisations |
 | Personal data | No names in the code or on the site | The hosted page is public |
 
 ## Requirements
@@ -26,7 +27,8 @@ Two people, two iPhones, one month, one attempt. Needed for about 90 days.
 - R1.1 At least 300 questions, covering all five chapters.
 - R1.2 Four forms, as in the real test: one answer from four, two answers from four, true/false, and which of two statements is correct.
 - R1.3 Every question has an explanation giving background, not just a repeat of the answer.
-- R1.4 No duplicates. No question depends on a fact where the handbook and the present day disagree.
+- R1.5 Every fact in a question, right answer, explanation, card, poster or story comes from the guide. Each question records the page it was checked against. Wrong options may use outside names, because they are never taught as true.
+- R1.4 No duplicates. The guide names Queen Elizabeth II as monarch, so content says "the monarch". Where another figure may have changed, the question says it is the guide's figure.
 
 **R2 Mock test**
 - R2.1 24 different questions, 45 minutes, pass at 18.

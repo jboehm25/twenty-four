@@ -16,7 +16,7 @@ export const chapters = [
 ];
 const list = x => (Array.isArray(x) ? x : [x]);
 const build = (ch, groups) => Object.entries(groups).flatMap(([story, rows]) =>
-  rows.map(([q, right, wrong, why]) => ({ id: 'q' + idOf(q + list(right).join()), ch, story, q, right: list(right), wrong, why })));
+  rows.map(([q, right, wrong, why, page]) => ({ id: 'q' + idOf(q + list(right).join()), ch, story, q, right: list(right), wrong, why, page })));
 
 export const questions = [...build(1, ch1), ...build(2, ch2), ...build(3, ch3a), ...build(3, ch3b), ...build(4, ch4), ...build(5, ch5)];
 export const stories = storyList;

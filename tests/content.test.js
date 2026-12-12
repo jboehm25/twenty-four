@@ -24,6 +24,15 @@ test('R1.2 every question has a valid form, and all four forms occur', () => {
 test('R1.3 every explanation adds something', () => {
   for(const q of questions) assert.ok(q.why && q.why.length>=50, `thin: ${q.q}`);
 });
+test('R1.5 every question records a guide page inside its chapter', () => {
+  // Reading-copy pages. Chapter 2 also draws on the capitals and flag pages.
+  const span={1:[[9,12]],2:[[13,14],[39,39],[58,59]],3:[[16,55],[97,97]],4:[[58,94]],5:[[97,127]]};
+  for(const q of questions) assert.ok(span[q.ch].some(([a,b])=>q.page>=a&&q.page<=b),`${q.ch} p${q.page}: ${q.q}`);
+});
+test('R1.5 topics the guide does not cover stay out', () => {
+  const all=JSON.stringify([questions.map(q=>[q.q,q.right,q.why]),cards,stories]);
+  for(const w of ['1973','Rosalind','Rocket','Runnymede','council tax','smoking ban','Elizabeth II is','King Charles III']) assert.ok(!all.includes(w),w);
+});
 test('R1.4 no duplicate questions or ids', () => {
   assert.equal(new Set(questions.map(q=>q.q.toLowerCase()+(/^which statement is correct/i.test(q.q)?q.right:''))).size,questions.length);
   assert.equal(new Set([...questions,...cards].map(q=>q.id)).size,questions.length+cards.length);

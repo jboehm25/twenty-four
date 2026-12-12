@@ -72,7 +72,7 @@ const about = () => `
   <ul class="facts"><li>24 questions, 45 minutes. 18 right is a pass.</li><li>It costs £50 each time, and you book at least 3 days ahead.</li>
   <li>Bring the same original ID you booked with.</li><li><a class="ext" href="https://www.gov.uk/life-in-the-uk-test" target="_blank" rel="noopener">Book on GOV.UK</a>, the only official site.</li></ul>
   <h2>About these questions</h2>
-  <p>They are original, written to cover the official handbook. The real questions are never published. Where the handbook is out of date, the app leaves the topic out. This app is not connected with the Home Office.</p>
+  <p>They are original questions, with every fact taken from the official guide: <i>Life in the United Kingdom: A Guide for New Residents</i>, 3rd edition, 2022 impression, © Crown copyright 2013. The real test questions are never published. The guide names Queen Elizabeth II as monarch, so the app says “the monarch” instead. This app is not connected with the Home Office.</p>
   <h2>Start again</h2><button class="btn bad" id="reset">Erase my progress</button>`;
 
 function home() {

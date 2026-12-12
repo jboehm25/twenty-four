@@ -14,4 +14,4 @@ Practice for the Life in the UK test. Unofficial, offline, no account.
 
 Phones pick up a new version the second time they are opened with a connection.
 
-Questions are original, written to cover the official handbook. The real questions are not published. See `SPEC.md`.
+Questions are original, and every fact in them comes from the official guide (3rd edition, 2022 impression). Each row in `app/data/` ends with the page it was checked against. The real questions are not published. See `SPEC.md`.
