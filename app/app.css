@@ -109,9 +109,9 @@ svg[viewBox="0 0 60 36"] { box-shadow: 0 0 0 1px var(--line); }
 .nation { background: var(--sheet); border-radius: 6px; overflow: hidden; }
 .nation .flagbox svg { width: 100%; border-bottom: 1px solid var(--line); }
 .nation div:last-child { padding: 10px 12px 14px; font-size: 17px; line-height: 1.35; }
-.nation h3 { font-size: 22px; line-height: 1.1; margin-bottom: 4px; }
-.nation { position: relative; }
-.nation .flower { position: absolute; right: 6px; bottom: 8px; width: 50px; }
+.nation h3 { padding-right: 40px; font-size: 22px; line-height: 1.1; margin-bottom: 4px; }
+.nation div:last-child { position: relative; }
+.nation .flower { position: absolute; right: 6px; top: 8px; width: 44px; }
 .wives { display: grid; grid-template-columns: repeat(2, 1fr); gap: 3px; background: var(--paper); }
 .wives div { padding: 14px 14px 16px; color: #fff; min-height: 128px; display: flex; flex-direction: column; gap: 6px; }
 .wives b { font-size: 21px; line-height: 1.1; }
